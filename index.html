@@ -23,6 +23,7 @@ ul,ol{margin:0;padding-left:28px}li{margin-bottom:6px}ol li{margin-bottom:12px}
 header{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px 36px;align-items:center}
 header p:last-child{margin:0}
 /* The photo: put a file called photo.jpg next to this page and it appears here. */
+.nophoto{grid-template-columns:minmax(0,1fr)}.nophoto #photo{display:none}
 #photo{width:200px;aspect-ratio:4/5;background:var(--tint);overflow:hidden}
 #photo img,#photo svg{display:block;width:100%;height:100%;object-fit:cover}
 figure{margin:0}
@@ -40,7 +41,7 @@ figcaption{color:var(--soft);font-size:16px;line-height:1.5}figcaption h3{color:
 <body>
 <main>
 <header>
-<div id="photo"><img src="photo.jpg" alt="Ulises Jaime-Yepez" onerror="this.outerHTML='<svg viewBox=&quot;0 0 200 250&quot; role=&quot;img&quot; aria-label=&quot;Photo to be added&quot;><g fill=&quot;var(--hot)&quot; opacity=&quot;.45&quot;><circle cx=&quot;100&quot; cy=&quot;100&quot; r=&quot;42&quot;/><path d=&quot;M18 250c0-58 34-90 82-90s82 32 82 90Z&quot;/></g></svg>'"></div>
+<div id="photo"><img src="photo.jpg" alt="Ulises Jaime-Yepez" onerror="this.closest('header').className='nophoto'"></div>
 <div>
 <h1>Ulises Jaime-Yepez</h1>
 <p>PhD, Applied Mathematics<br>Department of Applied Mathematics<br>Baskin School of Engineering<br>University of California, Santa Cruz<br>Santa Cruz, CA 95064</p>
